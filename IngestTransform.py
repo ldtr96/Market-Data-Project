@@ -47,7 +47,7 @@ def calculate_metrics(df,ticker):
 
     df['Date'] = df['Date'].astype(str)
 
-    # Re-order the columns before loading into SQLite DB
+    # Re-order the columns before loading into Postgres DB
     ordered_cols = [
         'Ticker',
         'Date',
